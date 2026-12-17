@@ -6,92 +6,141 @@
 
 <meta charset="UTF-8">
 
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="description" content="島原半島のお墓の清掃・管理、お墓参り代行、墓じまいのご相談。">
+<title>林田くらしサポート｜島原半島のお墓・草刈り・空き家管理</title>
 
-<title>島原お墓の見守り便</title>
+<meta name="description" content="島原半島の林田くらしサポート。お墓参り代行、戒名彫刻、草刈り、遺品整理、空き家・空き地管理、太陽光発電所の敷地管理まで地域密着で対応します。">
 
 <style>
 
-:root{--g:#315b4a;--d:#244638;--c:#f7f5ef;--gold:#b89558}
-
 *{box-sizing:border-box}
 
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",sans-serif;color:#303a35;line-height:1.85}
+html{scroll-behavior:smooth}
 
-header{background:var(--c);padding:16px}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Noto Sans JP",sans-serif;color:#333;line-height:1.85;background:#fff}
 
-header div{max-width:1000px;margin:auto;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+a{color:inherit;text-decoration:none}
 
-header a{color:var(--g);font-weight:bold;text-decoration:none}
+header{background:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid #e8e5dc}
 
-.hero{background:linear-gradient(120deg,#244638d9,#24463855),url("fugen-hero.png") center/cover no-repeat;color:white;padding:75px 20px;min-height:390px;display:flex;align-items:center}
+.header-inner{max-width:1100px;margin:auto;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
 
-.inner{max-width:1000px;margin:auto;width:100%}
+.logo{font-size:19px;font-weight:800;color:#315b4a}
 
-.hero h1{font-size:clamp(30px,6vw,48px);line-height:1.4}
+.logo small{display:block;font-size:10px;font-weight:500;color:#777}
 
-.hero p{font-size:17px;max-width:620px}
+nav{display:flex;gap:15px;font-size:12px;flex-wrap:wrap}
 
-.btn{display:inline-block;background:var(--gold);color:white;text-decoration:none;padding:11px 22px;border-radius:28px;font-weight:bold;margin:5px}
+.hero{background:linear-gradient(120deg,#244d40dd,#244d4088),url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1800&q=85") center/cover;color:white;text-align:center;padding:100px 20px}
 
-.btn.white{background:white;color:var(--d)}
+.hero h1{font-size:clamp(30px,6vw,48px);line-height:1.5;margin:0 0 15px}
 
-main{max-width:1000px;margin:auto;padding:30px 20px 55px}
+.hero p{font-size:17px;margin:8px 0}
 
-section{margin:35px 0}
+.hero .sub{font-size:13px;opacity:.9}
 
-h2{color:var(--d);border-left:4px solid var(--gold);padding-left:12px}
+.btns{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
 
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.btn{display:inline-block;padding:13px 24px;border-radius:30px;font-weight:bold}
 
-.card{background:var(--c);border-radius:13px;padding:20px}
+.btn-white{background:#fff;color:#315b4a}
 
-.card h3{color:var(--d);margin-top:0}
+.btn-green{background:#315b4a;color:#fff}
 
-.card a{color:var(--g);font-weight:bold;text-decoration:none}
+section{padding:65px 20px}
 
-.area{background:#f2f5f1;padding:20px;border-radius:12px}
+.container{max-width:1050px;margin:auto}
 
-.cta{background:var(--d);color:white;text-align:center;padding:28px;border-radius:15px}
+.section-title{text-align:center;margin-bottom:35px}
 
-.cta h2{color:white;border:0}
+.section-title h2{font-size:27px;color:#315b4a;margin:0}
 
-.phone{font-size:24px;font-weight:bold}
+.section-title p{color:#888;font-size:13px;margin:5px 0}
 
-footer{text-align:center;background:var(--c);padding:22px;font-size:13px}
+.intro{text-align:center;background:#f7f8f4}
+
+.intro p{max-width:750px;margin:12px auto}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+
+.card{border:1px solid #e8e8e2;border-radius:13px;padding:23px;background:#fff;box-shadow:0 4px 15px #00000008}
+
+.card .num{font-size:12px;color:#a18b5c;font-weight:bold}
+
+.card h3{color:#315b4a;margin:5px 0 10px;font-size:19px}
+
+.card p{font-size:14px;margin:0;color:#555}
+
+.price{background:#f7f8f4}
+
+.price-table{width:100%;border-collapse:collapse;background:white;border-radius:12px;overflow:hidden}
+
+.price-table th,.price-table td{padding:15px;border-bottom:1px solid #eee;text-align:left}
+
+.price-table th{background:#315b4a;color:white;width:38%}
+
+.note{font-size:13px;color:#666;margin-top:15px}
+
+.highlight{font-size:25px;font-weight:bold;color:#315b4a}
+
+.area{background:#fff}
+
+.area-box{background:#f7f8f4;padding:25px;border-radius:12px;text-align:center}
+
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;text-align:center}
+
+.flow div{padding:18px;background:#f7f8f4;border-radius:10px}
+
+.flow b{display:block;color:#315b4a}
+
+.contact{background:#315b4a;color:white;text-align:center}
+
+.contact h2{font-size:28px;margin:0 0 10px}
+
+.contact p{margin:8px 0}
+
+.contact .btn-white{color:#315b4a}
+
+.phone{font-size:28px;font-weight:bold}
+
+footer{background:#243c33;color:#ddd;text-align:center;padding:25px 15px;font-size:12px}
+
+footer p{margin:4px}
+
+@media(max-width:650px){
+
+ .header-inner{align-items:flex-start;flex-direction:column}
+
+ nav{gap:12px}
+
+ .hero{padding:75px 15px}
+
+ section{padding:48px 16px}
+
+ .price-table th,.price-table td{padding:11px;font-size:13px}
+
+}
 
 </style>
 
 </head>
 
-<div style="text-align:center;padding:30px 15px;background:#f7f5ef;">
-
-  <p style="font-weight:bold;font-size:18px;">LINEでお気軽にご相談ください</p>
-
-  <a href="https://lin.ee/XHkcTC7"
-
-     style="display:inline-block;background:#06C755;color:white;padding:14px 30px;border-radius:30px;text-decoration:none;font-weight:bold;">
-
-    LINEで無料相談する
-
-  </a>
-
-</div>
 <body>
 
 <header>
 
-<div>
+<div class="header-inner">
 
-<a href="index.html">島原お墓の見守り便</a>
+<div class="logo">林田くらしサポート<small>運営：林田石材店</small></div>
 
 <nav>
 
-<a href="#service">サービス</a>　
+<a href="#service">サービス</a>
 
-<a href="#area">対応エリア</a>　
+<a href="#price">料金</a>
+
+<a href="#area">対応エリア</a>
 
 <a href="#contact">お問い合わせ</a>
 
@@ -103,65 +152,125 @@ footer{text-align:center;background:var(--c);padding:22px;font-size:13px}
 
 <div class="hero">
 
-<div class="inner">
+<p class="sub">島原半島・諫早市・大村市を中心に対応</p>
 
-<small>SHIMABARA LOCAL GRAVE CARE</small>
+<h1>お墓のことから、<br>暮らしのことまで。</h1>
 
-<h1>ご先祖様のお墓を、<br>これからも大切に。</h1>
+<p>地域の皆さまの「困った」をお手伝いします。</p>
 
-<p>島原半島のお墓の清掃・管理、お墓参り代行、墓じまいのご相談を地域密着でお手伝いします。</p>
+<div class="btns">
 
-<a class="btn" href="#service">サービスを見る</a>
+<a class="btn btn-white" href="tel:08052146790">電話で相談する</a>
 
-
-
-</div>
+<a class="btn btn-green" href="https://lin.ee/XHkcTC7" target="_blank" rel="noopener">LINEで相談する</a>
 
 </div>
 
-<main>
+</div>
 
-<section>
+<section class="intro">
 
-<h2>島原お墓の見守り便について</h2>
+<div class="container">
 
-<p>遠方に住んでいてお墓参りが難しい方、忙しくてお墓の手入れができない方に代わり、島原半島のお墓を心を込めてお手伝いします。作業内容や料金は事前にご案内します。</p>
+<div class="section-title">
+
+<h2>地域に寄り添う身近なサポート</h2>
+
+<p>ABOUT US</p>
+
+</div>
+
+<p>林田くらしサポートは、長年地域で石材業を営んできた林田石材店が運営する暮らしのお手伝いサービスです。</p>
+
+<p>お墓の管理から、草刈り、空き家・空き地の管理、片付けまで。地元だからこそできる丁寧な対応を大切にしています。</p>
+
+</div>
 
 </section>
 
 <section id="service">
 
-<h2>サービス内容</h2>
+<div class="container">
 
-<div class="cards">
+<div class="section-title">
+
+<h2>サービス案内</h2>
+
+<p>SERVICE</p>
+
+</div>
+
+<div class="grid">
 
 <div class="card">
 
-<h3>お墓の清掃・管理</h3>
+<div class="num">01 / お墓</div>
 
-<p>墓石まわりの清掃、草取り、定期的な見守り。作業後は写真でご報告します。</p>
+<h3>お墓参り代行・管理</h3>
 
-<a href="cleaning.html">詳しく見る →</a>
+<p>遠方にお住まいの方や、お参りが難しい方に代わってお墓参りや簡易清掃を行います。お花は造花を使用します。</p>
 
 </div>
 
 <div class="card">
 
-<h3>お墓参り代行</h3>
+<div class="num">02 / 石材</div>
 
-<p>お墓参りに行けない方に代わって、ご希望に合わせてお手伝いします。</p>
+<h3>戒名・法名の追加彫刻</h3>
 
-<a href="visit.html">詳しく見る →</a>
+<p>墓石への戒名・法名の追加彫刻を現地で直接行います。石の状態や彫刻内容を確認してお見積もりします。</p>
 
 </div>
 
 <div class="card">
 
-<h3>墓じまいのご相談</h3>
+<div class="num">03 / 片付け</div>
 
-<p>墓じまいを考え始めた方へ。状況やご希望を伺います。</p>
+<h3>遺品整理・生前整理</h3>
 
-<a href="close-grave.html">詳しく見る →</a>
+<p>家具や日用品などの仕分け、整理、梱包をお手伝いします。作業内容に応じてお見積もりします。</p>
+
+</div>
+
+<div class="card">
+
+<div class="num">04 / お庭・敷地</div>
+
+<h3>草刈り・敷地管理</h3>
+
+<p>ご自宅のお庭、空き地、管理地などの草刈りを行います。広さや草の状態に合わせて対応します。</p>
+
+</div>
+
+<div class="card">
+
+<div class="num">05 / 空き家</div>
+
+<h3>空き家・空き地の外部管理</h3>
+
+<p>建物の外観、敷地、郵便受け周辺などを目視で確認し、必要に応じて写真でご報告します。</p>
+
+</div>
+
+<div class="card">
+
+<div class="num">06 / 法人・事業者様</div>
+
+<h3>太陽光発電所の敷地管理</h3>
+
+<p>発電所敷地内の草刈り、フェンス周辺の除草、排水まわりの目視確認、巡回写真報告などに対応します。</p>
+
+</div>
+
+<div class="card">
+
+<div class="num">07 / お仏壇</div>
+
+<h3>仏壇じまいのご相談</h3>
+
+<p>仏壇じまいに伴う整理や段取りについてご相談を承ります。閉眼供養はお寺様へご依頼ください。</p>
+
+</div>
 
 </div>
 
@@ -169,86 +278,172 @@ footer{text-align:center;background:var(--c);padding:22px;font-size:13px}
 
 </section>
 
+<section id="price" class="price">
 
+<div class="container">
 
+<div class="section-title">
 
+<h2>料金の目安</h2>
 
-
-<section style="background:#f1f5ef; padding:22px; margin:20px 0; border-radius:12px; text-align:center;">
-
-  <h2>戒名・法名の追加彫刻</h2>
-
-  <p>墓石への戒名・法名の追加彫刻を承ります。</p>
-
-  <p>島原半島 25,000円〜<br>諫早市・大村市 28,000円〜</p>
-
-  <a href="engraving.html" style="display:inline-block; background:#526b59; color:white; padding:12px 24px; border-radius:8px; text-decoration:none;">
-
-    詳しくはこちら
-
-  </a>
-
-</section>
-<div style="text-align:center;padding:30px 15px;background:#edf2ed;">
-
-  <h2>暮らしのお困りごともご相談ください</h2>
-
-  <p>遺品整理・生前整理・仏壇じまい・草刈りなど</p>
-
-  <a href="benriya.html" style="display:inline-block;background:#365b4b;color:white;padding:12px 25px;border-radius:30px;text-decoration:none;font-weight:bold;">
-
-    暮らしのお助け隊はこちら
-
-  </a>
-
-
-<div style="background:#f0f4ed;padding:25px 15px;text-align:center;margin:30px 0;border-radius:12px;">
-
-  <h2>年間お墓管理プラン</h2>
-
-  <p>定期的なお墓の清掃・管理をお任せください。</p>
-
-  <p>遠方にお住まいの方も安心。<br>写真付きでお墓の状況をご報告します。</p>
-
-  <a href="annual.html" style="display:inline-block;background:#526b58;color:white;padding:14px 25px;border-radius:30px;text-decoration:none;font-weight:bold;">
-
-    年間管理プランを見る
-
-  </a>
+<p>PRICE</p>
 
 </div>
-<section id="area">
+
+<table class="price-table">
+
+<tr><th>お墓参り代行</th><td>12,000円（税込）〜</td></tr>
+
+<tr><th>お墓参り＋簡易清掃</th><td>23,000円（税込）</td></tr>
+
+<tr><th>戒名・法名の追加彫刻</th><td>島原半島 25,000円（税込）〜<br>諫早市・大村市 28,000円（税込）〜</td></tr>
+
+<tr><th>草刈り・敷地管理</th><td><span class="highlight">170円／㎡</span>（税別）<br>税込187円／㎡<br>最低料金 22,000円（税込）</td></tr>
+
+<tr><th>遺品整理・生前整理</th><td>現地確認後、お見積もり</td></tr>
+
+<tr><th>空き家・空き地の外部管理</th><td>現地確認後、お見積もり</td></tr>
+
+<tr><th>太陽光発電所の敷地管理</th><td>敷地面積・作業内容によりお見積もり</td></tr>
+
+</table>
+
+<p class="note">※草刈り料金は面積・草丈・傾斜・現地条件などにより変動する場合があります。刈草の回収・処分費は別途お見積もりです。</p>
+
+<p class="note">※戒名・法名彫刻は墓石の状態、彫刻内容、現地条件により追加費用が発生する場合があります。</p>
+
+<p class="note">※表示料金は目安です。正式な料金は作業内容を確認したうえでご案内します。</p>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>ご依頼の流れ</h2>
+
+<p>FLOW</p>
+
+</div>
+
+<div class="flow">
+
+<div><b>01 ご相談</b>電話・LINEでお気軽にご連絡ください。</div>
+
+<div><b>02 現地確認</b>必要に応じて現地の状況を確認します。</div>
+
+<div><b>03 お見積もり</b>作業内容と料金をご案内します。</div>
+
+<div><b>04 作業・ご報告</b>丁寧に作業し、必要に応じて写真でご報告します。</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="area" class="area">
+
+<div class="container">
+
+<div class="section-title">
 
 <h2>対応エリア</h2>
 
-<div class="area">
+<p>AREA</p>
 
-島原市・南島原市・雲仙市を中心に、島原半島で対応いたします。場所や作業内容について、まずはご相談ください。
+</div>
+
+<div class="area-box">
+
+<p><strong>島原半島を中心に、諫早市・大村市まで対応します。</strong></p>
+
+<p>サービス内容や現場の場所によっては、片道約2時間程度までご相談可能です。</p>
+
+<p>まずはお気軽にお問い合わせください。</p>
+
+</div>
 
 </div>
 
 </section>
-</main>
-<footer style="text-align:center; padding:30px 15px;">
 
-  <h2>まずはお気軽にご相談ください</h2>
+<section>
 
-  <p>お墓の場所やお困りごとをお聞かせください。</p>
+<div class="container">
 
-  <p>島原お墓の見守り便</p>
+<div class="section-title">
 
-  <p>電話：080-5214-6790</p>
+<h2>ご依頼前にご確認ください</h2>
 
-  <a class="btn white" href="tel:08052146790">
+<p>IMPORTANT</p>
 
-    電話で相談する
+</div>
 
-  </a>
+<div class="card">
 
-  <p>島原半島のお墓清掃・管理・お墓参り代行・墓じまい相談</p>
+<ul>
+
+<li>空き家管理は建物の外部確認が中心です。室内への立ち入り、鍵のお預かり、修理・工事は行っていません。</li>
+
+<li>家電製品の取り外し・処分は対応していません。</li>
+
+<li>家庭ごみや不用品の収集運搬・処分は、許可を持つ事業者または自治体のルールに沿ってお客様ご自身で手配をお願いします。</li>
+
+<li>太陽光発電所では草刈りや外周の確認などを行い、電気設備・配線には触れません。</li>
+
+<li>作業内容や現場状況によってはお引き受けできない場合があります。</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<div class="container">
+
+<h2>お問い合わせ</h2>
+
+<p>お見積もり・ご相談はお気軽にどうぞ。</p>
+
+<p>電話またはLINEからお問い合わせいただけます。</p>
+
+<p class="phone">080-5214-6790</p>
+
+<div class="btns">
+
+<a class="btn btn-white" href="tel:08052146790">電話をかける</a>
+
+<a class="btn btn-white" href="https://lin.ee/XHkcTC7" target="_blank" rel="noopener">LINEで相談する</a>
+
+</div>
+
+<p style="font-size:12px;margin-top:22px">運営：林田石材店</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p><strong>林田くらしサポート</strong></p>
+
+<p>運営：林田石材店</p>
+
+<p>島原半島・諫早市・大村市を中心に対応</p>
+
+<p>© 林田くらしサポート</p>
 
 </footer>
-</body>
 
+</body>
 
 </html>
